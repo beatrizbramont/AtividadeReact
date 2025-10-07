@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.buscador-container {
+  max-width: 480px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #fff0f0;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(188, 46, 46, 0.2);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.buscador-container h2 {
+  margin-bottom: 20px;
+  color: #b71c1c;
+  font-size: 26px;
+}
+
+input[type="text"] {
+  padding: 12px 14px;
+  width: 100%;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #b71c1c;
+}
+
+.botoes {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+button:hover {
+  transform: scale(1.02);
+}
+
+button:not(.btn-limpar) {
+  background-color: #d32f2f;
+  color: white;
+}
+
+button:not(.btn-limpar):hover {
+  background-color: #b71c1c;
+}
+
+.btn-limpar {
+  background-color: #f5c6c6;
+  color: #7a1f1f;
+}
+
+.btn-limpar:hover {
+  background-color: #e59b9b;
+}
+
+.resultado {
+  text-align: left;
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-top: 20px;
+}
+
+.resultado p {
+  margin: 8px 0;
+  color: #333;
+}
+
+.erro {
+  color: #b71c1c;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.buscador-container p {
+  font-style: italic;
+  color: #555;
+}

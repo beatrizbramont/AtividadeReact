@@ -1,0 +1,44 @@
+.profile-card {
+  width: 250px;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin: 20px;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.profile-card h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.5rem;
+  color: #d32f2f; /* vermelho vivo */
+  margin-bottom: 10px;
+}
+
+.profile-card p {
+  font-family: "Roboto", sans-serif;
+  color: #555;
+  margin: 5px 0;
+}
+
+.profile-card button {
+  margin-top: 15px;
+  background-color: #ff4b5c; /* vermelho vivo */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-card button:hover {
+  background-color: #ff6f61;
+  transform: scale(1.05);
+}
